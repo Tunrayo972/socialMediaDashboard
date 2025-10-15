@@ -1,0 +1,382 @@
+.switch {
+ --button-width: 3.5em;
+ --button-height: 2em;
+ --toggle-diameter: 1.5em;
+ --button-toggle-offset: calc((var(--button-height) - var(--toggle-diameter)) / 2);
+ --toggle-shadow-offset: 10px;
+ --toggle-wider: 3em;
+ --color-grey: #cccccc;
+ --color-green: #4296f4;
+}
+
+.slider {
+ display: inline-block;
+ width: var(--button-width);
+ height: var(--button-height);
+ background-color: var(--color-grey);
+ border-radius: calc(var(--button-height) / 2);
+ position: relative;
+ transition: 0.3s all ease-in-out;
+}
+
+.slider::after {
+ content: "";
+ display: inline-block;
+ width: var(--toggle-diameter);
+ height: var(--toggle-diameter);
+ background-color: #fff;
+ border-radius: calc(var(--toggle-diameter) / 2);
+ position: absolute;
+ top: var(--button-toggle-offset);
+ transform: translateX(var(--button-toggle-offset));
+ box-shadow: var(--toggle-shadow-offset) 0 calc(var(--toggle-shadow-offset) * 4) rgba(0, 0, 0, 0.1);
+ transition: 0.3s all ease-in-out;
+}
+
+.switch input[type="checkbox"]:checked + .slider {
+ background-color: var(--color-green);
+}
+
+.switch input[type="checkbox"]:checked + .slider::after {
+ transform: translateX(calc(var(--button-width) - var(--toggle-diameter) - var(--button-toggle-offset)));
+ box-shadow: calc(var(--toggle-shadow-offset) * -1) 0 calc(var(--toggle-shadow-offset) * 4) rgba(0, 0, 0, 0.1);
+}
+
+.switch input[type="checkbox"] {
+ display: none;
+}
+
+.switch input[type="checkbox"]:active + .slider::after {
+ width: var(--toggle-wider);
+}
+
+.switch input[type="checkbox"]:checked:active + .slider::after {
+ transform: translateX(calc(var(--button-width) - var(--toggle-wider) - var(--button-toggle-offset)));
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: "Jost", sans-serif;
+    color:  hsl(230, 17%, 14%);
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 150px;
+    padding-bottom: 80px;
+    /* background-color: hsl(0, 100%, 100%); */
+    background-color: hsl(225, 100%, 98%);
+}
+.card{
+    display: flex;
+    justify-content: space-between;
+    margin-top: -60px;
+    padding: 0 150px;
+}
+.each{
+    background-color: hsl(225, 100%, 98%);
+    width: 180px;
+    height: 180px;
+    /* align-items: center; */
+    text-align: center;
+    padding-top: 20px;
+    border-radius: 5px;
+}
+.each h1{
+    padding-top: 5px ;
+
+}
+.each p{
+    letter-spacing: 3px;
+    padding-top: 10px;
+}
+
+.ima{
+    padding-top: 15px;
+}
+ .ple{
+    display: flex;
+    /* justify-content: space-between; */
+    text-align: center;
+    /* align-items: center; */
+    justify-content: space-between;
+    /* gap: 50px; */
+    padding: 0 150px;
+ }
+ .fir{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    text-align: center;
+  
+    /* background-color: ; */
+ }
+ .sec{
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+    /* justify-content: center; */
+    align-items: center;
+    padding-top: 20px;
+ }
+.kk{
+      display: flex;
+    justify-content: space-between;
+    padding: 0 150px;
+    padding-top: 50px;
+}
+.com{
+      width: 180px;
+    height: 100px;
+    background-color: hsl(225, 100%, 98%);
+    border-radius: 8px; 
+}
+.h1{
+    padding-left: 150px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+#q{
+    gap: 40px;
+}
+
+#q1{
+    padding: 20px;
+}
+#q2{
+    gap: 75px;
+}
+#w{
+    gap: 70px;
+}
+
+#w1{
+    padding: 20px;
+}
+#w2{
+    gap: 75px;
+}
+#e{
+    gap: 75px;
+}
+
+#e1{
+    padding: 10px;
+
+}
+#r{
+    padding: 15px;
+}
+#r2{
+    gap: 45px;
+}
+#z{
+    padding: 20px;
+}
+#z1{
+    gap: 50px;
+}
+#x{
+    padding: 20px;
+}
+#x1{
+    gap: 73px;
+}
+#x2{
+    gap: 60px;
+}
+#v{
+    padding: 20px;
+}
+#v1{
+    gap: 70px;
+}
+#o{
+    padding: 5px;
+}
+.dd{
+    display: flex;
+    flex-direction: row;
+    /* align-items: center; */
+    /* text-align: center; */
+    justify-content: center;
+    gap: 10px;
+}
+.dd img{
+    /* height: auto;
+    width: auto; */
+    object-fit: contain;
+}
+.sw{
+    display: flex;
+    gap: 10px;
+    /* justify-content: center; */
+    align-items: center;
+}
+@media(max-width : 746px){
+    .nav{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    /* align-items: center; */
+    padding: 0px 0px;
+    /* padding-bottom: 80px; */
+    /* background-color: hsl(225, 100%, 98%); */
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    margin-top: 0px;
+    padding: 0 0px;
+    gap: 30px;
+    padding-top: 30px;
+    align-items: center;
+}
+.each{
+    background-color: hsl(225, 100%, 98%);
+    width: 350px;
+    height: 200px;
+    /* align-items: center; */
+    text-align: center;
+    padding-top: 20px;
+    border-radius: 5px;
+}
+ .ple{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+    /* text-align: center; */
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 0 0px;
+ }
+ .com{
+      width: 350px;
+    height: 150px;
+    background-color: hsl(225, 100%, 98%);
+    border-radius: 8px; 
+}
+.sw{
+    display: flex;
+    flex-direction: row;
+    gap: 130px;
+    margin-top: 20px;
+    /* justify-content: space-between; */
+    /* align-items: center; */
+}
+.in{
+    padding-top: 30px;
+}
+.kk{
+      display: flex;
+      flex-direction: column;
+    /* justify-content: space-between; */
+    padding: 0 0px;
+    padding-top: 0px;
+}
+.h1{
+    padding-left: 20px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    
+}
+#q{
+    gap: 150px;
+}
+
+#q1{
+    padding: 30px;
+}
+#q2{
+    margin-top: 30px;
+    gap: 197px;
+}
+#w{
+    gap: 210px;
+}
+
+#w1{
+    padding: 20px;
+}
+#w2{
+    gap: 203px;
+    margin-top: 30px;
+}
+#e{
+    gap: 200px;
+}
+
+#e1{
+    padding: 30px;
+}
+#e2{
+    gap: 150px;
+    margin-top: 30px;
+}
+#r{
+    padding: 30px;
+}
+#r2{
+    gap: 170px;
+    margin-top: 40px;
+}
+#r1{
+    gap: 140px;
+    
+}
+.kk{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-bottom: 20px;
+    padding-top: 30px;
+    gap: 30px;
+    align-items: center;
+}
+#z{
+    padding: 30px;
+}
+#z1{
+    gap: 200px;
+    margin-top: 30px;
+}
+#z2{
+    gap: 160px;
+}
+#x{
+    padding: 30px;
+}
+#x1{
+    gap: 210px;
+}
+#x2{
+    gap: 190px;
+    margin-top: 30px;
+}
+#v{
+    padding: 30px;
+}
+#v1{
+    gap: 200px;
+}
+#v2{
+    gap: 180px;
+    margin-top: 20px;
+}
+#o{
+    padding: 30px;
+}
+#o1{
+    gap: 150px;
+}
+#o2{
+    gap: 150px;
+    margin-top: 20px;
+}
+}
